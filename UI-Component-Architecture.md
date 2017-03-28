@@ -46,15 +46,18 @@ The app currently implements [cssnext](http://cssnext.io/) via PostCSS plugins, 
 - Include tests for the component within the folder as well (test framework still needs to be finalised- see #7)
 - Include a base version of the component that can be included without styles, a version that can be easily themed by overriding some control variables, and a version that has a full theme pre-bundled with it.
 
-Here's a blueprint for your component folder:
+Here's a blueprint for how external public imports should map to your component folder:
 
-- `Component`- this will be the name of your component as included by other files.
-    - `Component.js`- an unstyled component which accepts a [react-themeable](https://github.com/markdalgleish/react-themeable) themes key.
-    - `Component.css`- base [cssnext](http://cssnext.io/) stylesheet, without configuration vars. This allows child themes to reuse the base styles but include their own variable overrides for simple theming.
-    - `index.js`- a fully styled component as the default export. Should take the compiled class name mappings from `index.css` and apply the theme to the component, see `src/components/themed.js`.
-    - `index.css`- full theme styles for the component. Will mostly just load base theme variables & component-specific variables before bringing in styles from `Component.css`.
-    - `vars.css`- if your component has theme-related configuration variables, separate them into their own file here so that child themes can include their own version.
-    - `Component.test.js`- unit tests for the component. At minimum a single 'render' test should be provided.
+- `import 'components/Component'` &rarr; `/index.js`- a fully styled component is the default export. The folder name will be the name of your component as included by other files. `index.js` should simply take the compiled class name mappings from `index.css` and apply the theme to `Component.js` *(see `src/components/themed.js` helper)*.
+- `import 'components/Component/Component'` &rarr; `/Component.js`- an unstyled component which accepts a [react-themeable](https://github.com/markdalgleish/react-themeable) themes key to enable customisable styling at a 'replace all' level.
+- `@import "components/Component/Component.css"` &rarr; `/Component.css`- base [cssnext](http://cssnext.io/) stylesheet, without configuration vars. This allows child themes to reuse the base styles but include their own variable overrides for simple theming.
+
+Other than these exports, you're free to pretty much make up your own internal structure, but we find setting up a simple inheritance hierarchy makes future-proofing easier and more intuitive.
+
+- `/index.css`- full theme styles for the component. Usually just loads base theme variables & component-specific variables before bringing in styles from `Component.css`. 
+    - Components without styles don't need any CSS files. In these cases instead add a `package.json` with a `main` field pointing to the component's unstyled version.
+- `/vars.css`- if your component has theme-related configuration variables, separate them into their own file here so that child themes can copy or override and include their own versions. You should think of this file as a mapping between your base set of theme variables and mixins and a component-specific style language. It enables customisable styling from 'tweak global variables' down to 'tweak local component variables'.
+- `/Component.spec.js`- unit tests for the component. At minimum a single 'it renders' test should be provided.
 
 *:TODO: document `react-storybook` config*
 
