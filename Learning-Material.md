@@ -9,7 +9,7 @@ There's a lot of new tech underpinning this project, and though modularity is gr
 
 <!-- /MarkdownTOC -->
 
-### ES6 & ES7
+## ES6 & ES7
 
 These are the modern updates to JavaScript, if you haven't heard of them then you probably know 'classic' JavaScript (ES5). They add a host of convenience features and powerful new syntax.
 
@@ -26,7 +26,7 @@ Three different specs added to ES6 & ES7 which create more modern means of handl
 - https://spion.github.io/posts/why-i-am-switching-to-promises.html (details about Promises)
 - https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html (finer points of Promises)
 
-### React
+## React
 
 React implements the UI layer of our application. It's rather a departure from the ways you may have developed web applications with pure HTML, CSS and JavaScript before, so getting up to speed on its approach is important.
 
@@ -39,7 +39,7 @@ The recommended pattern for building React applications is via composable views.
 - https://medium.com/javascript-inside/why-the-hipsters-recompose-everything-23ac08748198
 - https://github.com/nikgraf/recompose/blob/master/docs/API.md
 
-### Redux
+## Redux
 
 Redux is the data layer of the application- it has evolved from previous architectures loosely dubbed "Flux", though bears little similarity to them. Essentially it is a convention-enforcing library which implements a one-way dataflow between the UI and application data. It can be summarised by three points:
 
@@ -57,7 +57,7 @@ On top of Redux, many additional features are possible. If you know nodejs alrea
 - [Redux thunk](https://github.com/gaearon/redux-thunk) is some simple middleware to allow returning functions as actions from the UI. The function will be executed until an action object is eventually dispatched. Note that sagas could be implemented directly on thunks- they are a lower-level concept that allows many things to be more readily integrated with Redux.
 - *more to come as things evolve...*
 
-### Webpack
+## Webpack
 
 Webpack is the build system which compiles our app for distribution. Pity the fool who ever has to deal with it, because configuration is often complex and arduous. Webpack itself is a continually moving target and you'll probably be building with alpha software at some point.
 

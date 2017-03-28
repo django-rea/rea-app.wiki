@@ -1,9 +1,9 @@
 - [[Home]]
 
-About this codebase
+**About this codebase**
 
 - [[UI Component Architecture]]
 
-Help and other stuff
+**For new contributors**
 
 - [[Learning Material]]

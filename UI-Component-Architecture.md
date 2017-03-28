@@ -8,7 +8,7 @@ We want UI elements to be built as self-contained modules which can easily be pu
 
 <!-- /MarkdownTOC -->
 
-#### Implementation concerns
+## Implementation concerns
 
 It's useful to document what we feel is important for our component implementation as opinions do differ...
 
@@ -39,7 +39,7 @@ We need to split up the style layer so that we can inject configuration into it 
 
 The app currently implements [cssnext](http://cssnext.io/) via PostCSS plugins, but could easily support SASS, LESS or a combination thereof via additional PostCSS plugins. We've tried to configure things in such a way as to allow use of other preprocessors in future if desirable.
 
-#### Authoring guidelines
+## Authoring guidelines
 
 - Create each UI view component in its own folder.
 - Keep all dependencies (styles, images, fonts) bundled in the same folder as the component.
@@ -58,7 +58,7 @@ Here's a blueprint for your component folder:
 
 *:TODO: document `react-storybook` config*
 
-#### Further reading
+## Further reading
 
 - https://speakerdeck.com/vjeux/react-css-in-js
 - https://github.com/nikgraf/future-react-ui
