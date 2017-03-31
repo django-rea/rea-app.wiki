@@ -51,11 +51,7 @@ This architecture gives you many benefits such as reduced complexity, easier deb
 
 You may also be interested in [some thoughts on testing React + Redux applications](https://medium.com/javascript-inside/some-thoughts-on-testing-react-redux-applications-8571fbc1b78f).
 
-On top of Redux, many additional features are possible. If you know nodejs already, you can think of Redux as being somewhat similar to 'Express.js for UI data'- it is a very lightweight framework which can have middlewares added to build other features on top of. Some of the core pieces used in our app:
-
-- [Redux saga](https://redux-saga.github.io/redux-saga/) gives us a defined and simple way of managing asynchronous actions.
-- [Redux thunk](https://github.com/gaearon/redux-thunk) is some simple middleware to allow returning functions as actions from the UI. The function will be executed until an action object is eventually dispatched. Note that sagas could be implemented directly on thunks- they are a lower-level concept that allows many things to be more readily integrated with Redux.
-- *more to come as things evolve...*
+On top of Redux, many additional features are possible. If you know nodejs already, you can think of Redux as being somewhat similar to 'Express.js for UI data'- it is a very lightweight framework which can have middlewares added to build other features on top of. For more info on our Redux setup see [[UI Data Architecture]].
 
 ## Webpack
 

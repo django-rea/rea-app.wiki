@@ -3,6 +3,7 @@
 **About this codebase**
 
 - [[UI Component Architecture]]
+- [[UI Data Architecture]]
 
 **For new contributors**
 
