@@ -8,3 +8,5 @@
 **For new contributors**
 
 - [[Learning Material]]
+- [[Coding Standards]]
+    - [[Writing Tests]]
