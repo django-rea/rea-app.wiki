@@ -1,6 +1,6 @@
-We expect that you will setup your editor to use [editorconfig](http://editorconfig.org/), eslint and flow; which takes care of most code consistency issues.
+We expect that you will setup your editor to use [editorconfig](http://editorconfig.org/), [tslint](https://palantir.github.io/tslint/) and a typescript language plugin; which should take care of most code consistency issues.
 
-Flow typedefs should be present for:
+Explicitly defined Typescript typedefs should be present for:
 
 - All function parameters
 - All React component props

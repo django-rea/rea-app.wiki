@@ -3,6 +3,7 @@ There's a lot of new tech underpinning this project, and though modularity is gr
 <!-- MarkdownTOC -->
 
 - [ES6 & ES7](#es6--es7)
+- [Typescript](#typescript)
 - [React](#react)
 - [Redux](#redux)
 - [Webpack](#webpack)
@@ -25,6 +26,11 @@ Three different specs added to ES6 & ES7 which create more modern means of handl
 - https://medium.com/@wavded/managing-node-js-callback-hell-1fe03ba8baf (callbacks, Promises and generators compared)
 - https://spion.github.io/posts/why-i-am-switching-to-promises.html (details about Promises)
 - https://pouchdb.com/2015/05/18/we-have-a-problem-with-promises.html (finer points of Promises)
+
+## Typescript
+
+- The [definitive Typescript guide](https://www.sitepen.com/blog/2013/12/31/definitive-guide-to-typescript/) is a great primer which runs through all the language features.
+- There is also a [Typescript cheat sheet](https://www.sitepen.com/blog/2013/12/31/typescript-cheat-sheet/).
 
 ## React
 
