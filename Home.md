@@ -19,7 +19,7 @@ This application attempts to be a new frontend to existing *'Open Value Network'
 - 1995-2000: Bob discovers REA, he and Bill [further develop REA](http://www.jeffsutherland.org/oopsla2000/mccarthy/mccarthy.htm) as a semantic model for internet supply chain collaboration.
 - 2000: Verna Allee [coins the term](http://www.sveiby.com/articles/Allee-ValueNets.htm) *"Value Network"* to describe and model tangible & intangible economic value within organisations.
 - 2002: ISO [adopts](https://www.iso.org/standard/67199.html) REA as their economic and accounting ontology.
-- 2005: Bob [begins to write](http://mikorizal.org/BeyondTheEnterprise.html) to the importance of expanding REA to cover ad-hoc networks of external economic entities.
+- 2005: Bob [begins to write](http://mikorizal.org/BeyondTheEnterprise.html) about the importance of expanding REA to cover ad-hoc networks of external economic entities.
 - 2005-2011: Bob works closely with Lynn Foster under the name 'Mikorizal Software' on [several open supply chain projects](http://mikorizal.org/groups.html); targeting timber, food networks & fishing industries.
 - 2012: Open hardware manufacturer Sensorica gets involved with REA and coins the term *"Open Value Network"* (OVN). They develop the *Network Resource Planning* (NRP) [software](http://nrp.sensorica.co/) in collaboration with Bob & Lynn. This is the first iteration of the software on which django-rea and its forks are based.
     - [NRP system architecture presentation](https://speakerdeck.com/mikorizal/how-everything-is-connected-in-nrp) **(mandatory reading!)**
