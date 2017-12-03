@@ -27,7 +27,7 @@ This application attempts to be a new frontend to existing *'Open Value Network'
 - 2014 - Lynn Foster, Elf Pavlik, Mikey Williams, and Jon Richter start the [Value Flows project](https://www.valueflo.ws/) to develop a common vocabulary for apps in economic networks using Linked Open Data. Other people arrive and help, including Kalin Maldzhanski, Paul Mackay, and Elio Qoshi.
 - 2016: Bill expands upon the concept of an *Open Value Network*, building on his prior REA model.
     - [OVN / REA presentation slides](https://drive.google.com/file/d/0BxlqOeaPnXHfTkpPRlFNbzcxR0k/view)
-- Q1 2016: Sensorica's NRP software is [forked](https://github.com/FreedomCoop/valuenetwork) by FreedomCoop and becomes OCP (*Open Collaboration Platform*). Many updates are made and integrations with economic networks ([FairCoin](https://fair-coin.org/)) begin.
+- Q1 2016: Sensorica's NRP software is [forked](https://github.com/FreedomCoop/valuenetwork) by FreedomCoop and becomes OCP (*Open Collaboration Platform*). Many updates are made and integrations with digital currencies ([FairCoin](https://fair-coin.org/)) begin.
 - Q3 2016: [Another fork](https://github.com/gopacifia/DEEP/) of NRP is made by GoPacifica and further development continues on that project.
 - 2016-2017 Lynn and Bob join with others to continue work on developing the REA ontology, incorporating learnings from prior projects & concepts, including NRP & OVN, as well as others. The project name is genericised to *"[Value Flows](https://valueflo.ws/)"* and becomes focused on working towards common standards.
 - Dec 2016: Valueflows team members [discuss and outline](https://github.com/valueflows/valueflows/issues/169) requirements for a modular & community-centered design process around OVN-compatible apps.
