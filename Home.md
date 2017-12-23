@@ -23,6 +23,7 @@ This application attempts to be a new frontend to existing *'Open Value Network'
 - 2005-2011: Bob works closely with Lynn Foster under the name 'Mikorizal Software' on [several open supply chain projects](http://mikorizal.org/groups.html); targeting timber, food networks & fishing industries.
 - 2012: Open hardware manufacturer Sensorica gets involved with REA and coins the term *"Open Value Network"* (OVN). They develop the *Network Resource Planning* (NRP) [software](http://nrp.sensorica.co/) in collaboration with Bob & Lynn. This is the first iteration of the software on which django-rea and its forks are based.
     - [NRP system architecture presentation](https://speakerdeck.com/mikorizal/how-everything-is-connected-in-nrp) **(mandatory reading!)**
+    - [Value equations explainer](https://speakerdeck.com/mikorizal/10-nrp-value-equation-concepts-and-tutorial)
 - 2013 - Joshua Vial of Enspiral proposes an [Open App Ecosystem](https://github.com/open-app/core). Mikey Williams proposes a common method of [inter-app communication](https://www.loomio.org/d/N1zJ57Q9/inter-app-communication) which settles on Json-LD and Linked Open Data.
 - 2014 - Lynn Foster, Elf Pavlik, Mikey Williams, and Jon Richter start the [Value Flows project](https://www.valueflo.ws/) to develop a common vocabulary for apps in economic networks using Linked Open Data. Other people arrive and help, including Kalin Maldzhanski, Paul Mackay, and Elio Qoshi.
 - 2016: Bill expands upon the concept of an *Open Value Network*, building on his prior REA model.
